@@ -1,0 +1,7 @@
+2台 08:45 (今天),https://vod.weathertv.cn/video/2026/12/19/202612191797641101693.mp4
+1台 07:55 (今天),https://vod.weathertv.cn/video/2026/12/19/202612191797640428669.mp4
+4台 04:54 (今天),https://vod.weathertv.cn/video/2026/12/19/202612191797630336614.mp4
+7台 13:22 (昨天),https://vod.weathertv.cn/video/2026/12/18/202612181797571356088.mp4
+5台 13:14 (昨天),https://vod.weathertv.cn/video/2026/12/18/202612181797570863819.mp4
+1台 12:30 (昨天),https://vod.weathertv.cn/video/2026/12/18/202612181797570983261.mp4
+联播 预报 (昨天),https://vod.weathertv.cn/video/2026/12/18/202612181797606737557.mp4
